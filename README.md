@@ -17,7 +17,7 @@ This project demonstrates frontend development skills including layout structuri
 
 ## 🖼️ Project Preview
 
-![Project Preview](project-overview.png)
+ <img width="1920" height="4128" alt="image" src="https://github.com/user-attachments/assets/3fa3f6bd-5c3f-471e-9e09-9069c7b2857c" />
 
 > Replace `project-overview.png` with your actual screenshot file name.
 
@@ -41,8 +41,7 @@ This project demonstrates frontend development skills including layout structuri
 ## 🛠️ Technologies Used
 
 <p align="left">
-  <img width="1920" height="4128" alt="image" src="https://github.com/user-attachments/assets/3fa3f6bd-5c3f-471e-9e09-9069c7b2857c" />
-
+  <img src="https://skillicons.dev/icons?i=html,css,vscode,github" />
 </p>
 
 ### Core Technologies
@@ -111,7 +110,7 @@ This website is optimized for:
 > Add your live website link here
 
 ```bash
-https://your-live-demo-link.com
+https://bonkimchakroborty.github.io/figma-to-html-convert-project-1/
 ```
 
 ---
@@ -121,7 +120,7 @@ https://your-live-demo-link.com
 Clone the repository:
 
 ```bash
-git clone https://github.com/your-username/kinetic-project.git
+git clone https://github.com/bonkimchakroborty/figma-to-html-convert-project-1.git
 ```
 
 Open the project folder:
